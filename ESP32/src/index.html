@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Nitip.In Calibration Tool</h1>
+  <button id="connect">Connect ESP32</button>
+  <h2>Berat: <span id="weight">0</span> gram</h2>
+  <button id="tare">Set 0 (Tare)</button>
+
+  <script>
+    const port = await navigator.serial.requestPort();
+    await port.open({ baudRate: 115200 });
+    
+    // Logika pembacaan data dari Serial
+    // (Ini bagian paling krusial untuk menangkap teks "BERAT:...")
+    // 
+  </script>
+</body>
+</html>
